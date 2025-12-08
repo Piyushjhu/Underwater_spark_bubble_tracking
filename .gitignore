@@ -14,6 +14,9 @@ __pycache__/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
+# Backup files
+*_backup_*.ipynb
+
 # IDE
 .vscode/
 .idea/
